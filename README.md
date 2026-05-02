@@ -1,0 +1,1 @@
+计算机VI仿照windows自带的计算器制造了一个LabVIEW小程序
